@@ -4,7 +4,7 @@ Website Outline:
 * Membership
 * FAQ
 * Contact Us/About
-* Liquor Store:
+* Liquor Store (Links to page that is formatted differently?):
 * * Wines
 * * Beers
 * * Spirits/Sake
