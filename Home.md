@@ -1,1 +1,3 @@
-Welcome to the sprovemarketplace wiki!
+Competing Liquor Store: https://hudsonlights.linwood.wine/
+
+Competing Market Place: http://www.hudsongreenemarket.com/
