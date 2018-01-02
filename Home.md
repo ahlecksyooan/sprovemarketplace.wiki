@@ -1,8 +1,13 @@
-Websit Outline:
+Website Outline:
 * HomePage
+* Menu/Schedule
+* Membership
+* FAQ
 * Contact Us/About
 * Liquor Store:
-* * Inventory
+* * Wines
+* * Beers
+* * Spirits/Sake
 
 Competing Liquor Store: https://hudsonlights.linwood.wine/
 
