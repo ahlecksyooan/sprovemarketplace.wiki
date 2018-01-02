@@ -2,6 +2,7 @@ Website Outline:
 * HomePage
 * Menu/Schedule
 * Membership
+* Catering (TBD)
 * FAQ
 * Contact Us/About
 * Liquor Store (Links to page that is formatted differently?):
