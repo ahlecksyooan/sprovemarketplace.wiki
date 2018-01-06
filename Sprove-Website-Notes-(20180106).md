@@ -2,7 +2,7 @@
 
 **High level requirements:**
 * Homepage should be functional. Link to pages that say "Coming Soon" or "Work In Progress"
-* * HomePage:
+  * HomePage:
 * * * Location/Contact information
 * * * Store Hours
 * * * Embedded Google Maps 
