@@ -3,11 +3,11 @@
 **High level requirements:**
 * Homepage should be functional. Link to pages that say "Coming Soon" or "Work In Progress"
   * HomePage:
-* * * Location/Contact information
-* * * Store Hours
-* * * Embedded Google Maps 
-* * * Scrolling/Clicking Store Graphics with highlights of Sprove
-* * * Various tabs for future pages
+    * Location/Contact information
+    * Store Hours
+    * Embedded Google Maps 
+    * Scrolling/Clicking Store Graphics with highlights of Sprove
+    * Various tabs for future pages
 
 **Internally Built/Vendor Template**
 * Shopify
