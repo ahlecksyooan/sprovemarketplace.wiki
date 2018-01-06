@@ -1,6 +1,6 @@
-GO LIVE DATE: January 20th 2018
+# GO LIVE DATE: January 20th 2018
 
-High level requirements:
+**High level requirements:**
 * Homepage should be functional. Link to pages that say "Coming Soon" or "Work In Progress"
 * * HomePage:
 * * * Location/Contact information
@@ -9,13 +9,13 @@ High level requirements:
 * * * Scrolling/Clicking Store Graphics with highlights of Sprove
 * * * Various tabs for future pages
 
-Internally Built/Vendor Template
+**Internally Built/Vendor Template**
 * Shopify
 * Squarespace
 * Wordpress
 * Others?
 
-Will Need:
+**Will Need:**
 * Graphics. Alexis has a converter to obtain higher resolution graphics
 * Store stock photos
 * Different forms of logo (Square, rectangle, etc)
