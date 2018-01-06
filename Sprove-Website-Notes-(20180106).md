@@ -9,7 +9,11 @@ High level requirements:
 * * * Scrolling/Clicking Store Graphics with highlights of Sprove
 * * * Various tabs for future pages
 
-
+Internally Built/Vendor Template
+* Shopify
+* Squarespace
+* Wordpress
+* Others?
 
 Competing Liquor Store: https://hudsonlights.linwood.wine/
 
