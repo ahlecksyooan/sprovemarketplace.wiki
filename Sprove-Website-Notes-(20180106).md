@@ -1,4 +1,4 @@
-# GO LIVE DATE: January 20th 2018
+### GO LIVE DATE: January 20th 2018
 
 **High level requirements:**
 * Homepage should be functional. Link to pages that say "Coming Soon" or "Work In Progress"
