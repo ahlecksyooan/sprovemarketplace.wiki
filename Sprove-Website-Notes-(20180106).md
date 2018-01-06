@@ -15,6 +15,13 @@ Internally Built/Vendor Template
 * Wordpress
 * Others?
 
+Will Need:
+* Graphics. Alexis has a converter to obtain higher resolution graphics
+* Store stock photos
+* Different forms of logo (Square, rectangle, etc)
+* Requirements for text? Consistent font, branding, color palette, etc.
+
+
 Competing Liquor Store: https://hudsonlights.linwood.wine/
 
 Competing Market Place: http://www.hudsongreenemarket.com/
